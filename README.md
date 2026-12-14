@@ -2,6 +2,11 @@
 
 # Follow Builders, Not Influencers
 
+**Daily AI Digest · 2026-12-14** · [Bilingual editorial rules (Chinese)](rules/daily-digest.md).
+Ask the skill for a “Daily AI Digest draft”. This is a draft-only editorial
+workflow, not a scheduler or a Gmail integration. Bring your own sources,
+authorized mail access and private settings. The original workflow follows.
+
 An AI-powered digest that tracks the top builders in AI — researchers, founders, PMs,
 and engineers who are actually building things — and delivers curated summaries of
 what they're saying.
