@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "excerptChars": 600,
+  "note": "播客看过去 7 天，博客看过去 72 小时。这是取材窗口，不是 14 日去重：不记录已见过的节目或文章，窗口里的条目不会因为上一期写过就去掉。摘要只取发布方自己的短描述，不下载全文转写。",
+  "podcasts": [
+    {
+      "name": "Latent Space",
+      "kind": "podcast",
+      "rssUrl": "https://api.substack.com/feed/podcast/1084089.rss",
+      "page": "https://www.youtube.com/@LatentSpacePod",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "main 的 config/default-sources.json。原地址经 pod2txt 转发，这里只用其中的 Substack RSS。"
+    },
+    {
+      "name": "Training Data",
+      "kind": "podcast",
+      "rssUrl": "https://feeds.megaphone.fm/trainingdata",
+      "page": "https://www.youtube.com/playlist?list=PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "main 的 config/default-sources.json。"
+    },
+    {
+      "name": "No Priors",
+      "kind": "podcast",
+      "rssUrl": "https://feeds.megaphone.fm/nopriors",
+      "page": "https://www.youtube.com/@NoPriorsPodcast",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "main 的 config/default-sources.json。"
+    },
+    {
+      "name": "Unsupervised Learning",
+      "kind": "podcast",
+      "rssUrl": "https://feeds.simplecast.com/dOSE_bdP",
+      "page": "https://www.youtube.com/@RedpointAI",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "main 的 config/default-sources.json。"
+    },
+    {
+      "name": "The MAD Podcast with Matt Turck",
+      "kind": "podcast",
+      "rssUrl": "https://anchor.fm/s/f2ee4948/podcast/rss",
+      "page": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "main 的 config/default-sources.json。"
+    },
+    {
+      "name": "AI & I by Every",
+      "kind": "podcast",
+      "rssUrl": "https://anchor.fm/s/ed1f5584/podcast/rss",
+      "page": "https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "main 的 config/default-sources.json。"
+    },
+    {
+      "name": "Lenny's Podcast",
+      "kind": "podcast",
+      "rssUrl": "https://api.substack.com/feed/podcast/10845.rss",
+      "page": "https://www.lennysnewsletter.com/podcast",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "扩展规则 2A.C，且用户长期订阅。原默认名单没有这一档，仍然保留。"
+    },
+    {
+      "name": "How I AI",
+      "kind": "podcast",
+      "rssUrl": "https://anchor.fm/s/1035b1568/podcast/rss",
+      "page": "https://www.chatprd.ai/how-i-ai/",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "扩展规则 2A.C。Claire Vo。"
+    },
+    {
+      "name": "Dive Club",
+      "kind": "podcast",
+      "rssUrl": "https://media.rss.com/diveclub/feed.xml",
+      "page": "https://dive.club",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "扩展规则 2A.C。"
+    },
+    {
+      "name": "First of Kind",
+      "kind": "podcast",
+      "rssUrl": "https://feeds.transistor.fm/first-of-kind",
+      "page": "https://firstofkind.com",
+      "lookbackHours": 168,
+      "limit": 2,
+      "origin": "扩展规则 2A.C。Soleio。"
+    }
+  ],
+  "blogs": [
+    {
+      "name": "Anthropic Engineering",
+      "kind": "blog",
+      "rssUrl": null,
+      "page": "https://www.anthropic.com/engineering",
+      "lookbackHours": 72,
+      "limit": 2,
+      "origin": "main 的 config/default-sources.json。",
+      "gap": "没有 RSS。索引页首屏也不再列出文章，自动摘录恢复不了，请人工打开 https://www.anthropic.com/engineering"
+    },
+    {
+      "name": "Claude Blog",
+      "kind": "blog",
+      "rssUrl": "https://claude.com/blog/rss.xml",
+      "page": "https://claude.com/blog",
+      "lookbackHours": 72,
+      "limit": 2,
+      "origin": "main 的 config/default-sources.json。现在用博客 RSS 的短描述，不抓整篇文章。"
+    },
+    {
+      "name": "Lenny's Newsletter",
+      "kind": "blog",
+      "rssUrl": "https://www.lennysnewsletter.com/feed",
+      "page": "https://www.lennysnewsletter.com",
+      "lookbackHours": 72,
+      "limit": 2,
+      "origin": "扩展规则 2A.C 把 Lenny's Podcast / Newsletter 列为播客加 newsletter。"
+    },
+    {
+      "name": "Figma Blog",
+      "kind": "blog",
+      "rssUrl": "https://www.figma.com/blog/feed/atom.xml",
+      "page": "https://www.figma.com/blog/",
+      "lookbackHours": 72,
+      "limit": 2,
+      "origin": "扩展规则 2A.C。"
+    },
+    {
+      "name": "OpenAI News",
+      "kind": "blog",
+      "rssUrl": "https://openai.com/news/rss.xml",
+      "page": "https://openai.com/news/",
+      "lookbackHours": 72,
+      "limit": 2,
+      "origin": "扩展规则 2A.C。"
+    },
+    {
+      "name": "Google AI Blog",
+      "kind": "blog",
+      "rssUrl": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "page": "https://blog.google/innovation-and-ai/technology/ai/",
+      "lookbackHours": 72,
+      "limit": 2,
+      "origin": "扩展规则 2A.C。"
+    },
+    {
+      "name": "Meta Blog",
+      "kind": "blog",
+      "rssUrl": null,
+      "page": "https://ai.meta.com/blog/",
+      "lookbackHours": 72,
+      "limit": 2,
+      "origin": "扩展规则 2A.C，AI 眼镜 / MR。规则写明 RSS 不稳定时人工核对。",
+      "gap": "没有单独的 AI 眼镜 RSS。整站新闻 RSS 会把无关公司新闻收进来，所以不自动拉取。请人工核对 https://ai.meta.com/blog/ 和 https://about.fb.com/news/"
+    }
+  ]
+}

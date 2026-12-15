@@ -7,6 +7,7 @@ import {
 } from "./classify.js";
 import { parseFollowing } from "./following.js";
 import { readFile } from "node:fs/promises";
+import { catalogSources, loadMediaCatalog } from "./media.js";
 import { updateOnce, watchUpdates } from "./update.js";
 import { buildPacket, readNotesDocument, readPostsDocument } from "./packet.js";
 
@@ -16,10 +17,10 @@ const HELP = `follow-builders — 从自己的关注和四个方向准备简报�
   node bin/follow-builders.js check
   node bin/follow-builders.js sources [--following 导出.txt]
   node bin/follow-builders.js packet --posts 帖子.json [--following 导出.txt] [--notes 摘录.json]
-  node bin/follow-builders.js update [--following 导出.txt] [--posts 帖子.json] [--notes 摘录.json] [--out 目录] [--watch 秒]
+  node bin/follow-builders.js update [--following 导出.txt] [--posts 帖子.json] [--notes 摘录.json] [--out 目录] [--watch 秒] [--offline]
 
-自动更新是 update。加 --watch 后按间隔重读本地文件并重写草稿。它不访问网络。
-帖子需要你自己的读取器另存为 JSON。程序不拉取旧的集中 feed。
+自动更新是 update。它会拉取播客和官方博客的短摘要，并重读本地的关注导出和帖子文件。
+--offline 跳过播客和博客。--watch 按间隔重跑。X 帖子仍来自本地文件，不拉取集中 feed，也不发邮件。
 `;
 
 export function parseArgs(argv) {
@@ -74,7 +75,13 @@ export async function main(argv, io = {}) {
     if (opts.command === "check") {
       const counts = assertData(data.rosterDoc, data.reviewedDoc);
       const directions = countsByDirection(data.rosterDoc.accounts);
+      const media = loadMediaCatalog();
+      const names = catalogSources(media).map((source) => source.name);
+      if (!names.includes("Lenny's Podcast")) {
+        throw new Error("播客名单里没有 Lenny's Podcast。");
+      }
       log(`名单 ${counts.roster}。已审阅排除 ${counts.reviewedOut}。工程 ${directions.engineering}，AI 产品 ${directions["ai-product"]}，设计 ${directions.design}，硬件 ${directions.hardware}。`);
+      log(`播客 ${media.podcasts.length}。博客 ${media.blogs.length}。Lenny's Podcast 在播客名单里。`);
       return 0;
     }
     if (opts.command === "sources") {
@@ -125,6 +132,7 @@ export async function main(argv, io = {}) {
         notesPath: opts.notes,
         outDir: opts.out ?? join(process.cwd(), "drafts"),
         data,
+        skipMedia: Boolean(opts.offline),
       };
       if (opts.watch !== undefined) {
         await watchUpdates({ ...updateOptions, watch: opts.watch }, log, err);

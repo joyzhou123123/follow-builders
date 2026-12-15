@@ -16,7 +16,7 @@ const FORBIDDEN = [
   "from 'dotenv'",
   "from \"dotenv\"",
   "node-fetch",
-  "fetch(",
+  "pod2txt",
 ];
 
 async function sourceFiles(dir) {
@@ -30,7 +30,7 @@ async function sourceFiles(dir) {
   return files;
 }
 
-test("the program does not fetch feeds or send messages", async () => {
+test("the program does not send messages or download transcripts", async () => {
   const files = [
     ...(await sourceFiles(join(ROOT, "src"))),
     ...(await sourceFiles(join(ROOT, "bin"))),
@@ -40,6 +40,9 @@ test("the program does not fetch feeds or send messages", async () => {
     const text = await readFile(file, "utf8");
     for (const needle of FORBIDDEN) {
       assert.equal(text.includes(needle), false, `${file} contains ${needle}`);
+    }
+    if (!file.endsWith(`${join("src", "media.js")}`) && text.includes("fetch(")) {
+      assert.fail(`${file} calls fetch`);
     }
   }
 });

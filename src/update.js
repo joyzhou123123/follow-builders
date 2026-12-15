@@ -8,6 +8,7 @@ import {
 } from "./classify.js";
 import { renderDraft, shanghaiDate } from "./draft.js";
 import { parseFollowing } from "./following.js";
+import { collectMedia } from "./media.js";
 import { buildPacket, readNotesDocument, readPostsDocument } from "./packet.js";
 
 async function readJsonFile(path, label) {
@@ -51,9 +52,14 @@ export async function updateOnce(options = {}) {
   const posts = options.postsPath
     ? readPostsDocument(await readJsonFile(options.postsPath, "帖子文件"))
     : [];
-  const notes = options.notesPath
+  const userNotes = options.notesPath
     ? readNotesDocument(await readJsonFile(options.notesPath, "摘录文件"))
     : [];
+  let media = { notes: [], gaps: [] };
+  if (!options.skipMedia) {
+    media = await collectMedia({ now, fetchImpl: options.fetchImpl, catalog: options.mediaCatalog });
+  }
+  const notes = [...media.notes, ...userNotes];
 
   const generatedAt = now.toISOString();
   const packet = buildPacket({
@@ -70,7 +76,14 @@ export async function updateOnce(options = {}) {
   const packetName = `${day}.packet.json`;
   const draftPath = join(outDir, `${day}.md`);
   const packetPath = join(outDir, packetName);
-  const draft = renderDraft({ result, packet, day, packetName });
+  const draft = renderDraft({
+    result,
+    packet,
+    day,
+    packetName,
+    mediaGaps: media.gaps,
+    mediaSkipped: Boolean(options.skipMedia),
+  });
   await writeFile(draftPath, draft, "utf8");
   await writeFile(packetPath, JSON.stringify(packet), "utf8");
 
@@ -80,7 +93,7 @@ export async function updateOnce(options = {}) {
     await writeFile(pendingPath, `${JSON.stringify(result.pending, null, 2)}\n`, "utf8");
   }
 
-  const line = `草稿 ${draftPath} · 纳入 ${result.included.length} · 帖子 ${packet.coverage.kept} · 约 ${packet.tokens.approxTokens} token · 不发送`;
+  const line = `草稿 ${draftPath} · 纳入 ${result.included.length} · 帖子 ${packet.coverage.kept} · 摘录 ${packet.coverage.notesKept} · 约 ${packet.tokens.approxTokens} token · 不发送`;
   return { draftPath, packetPath, pendingPath, packet, result, line };
 }
 

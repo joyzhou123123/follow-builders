@@ -23,7 +23,7 @@ function handlesFor(included, direction) {
     .sort((a, b) => a.localeCompare(b));
 }
 
-export function renderDraft({ result, packet, day, packetName }) {
+export function renderDraft({ result, packet, day, packetName, mediaGaps = [], mediaSkipped = false }) {
   const lines = [];
   lines.push(`# 草稿 ${day}`);
   lines.push("");
@@ -89,8 +89,13 @@ export function renderDraft({ result, packet, day, packetName }) {
     lines.push(post.url);
     lines.push("");
   }
+  if (mediaSkipped) {
+    lines.push("播客和官方博客这次没有拉取。");
+    lines.push("");
+  }
   for (const note of packet.notes) {
-    lines.push(`### ${note.kind === "podcast" ? "播客摘录" : "博客摘录"} · ${note.title || note.source || "未命名"}`);
+    const label = note.kind === "podcast" ? "播客摘录" : "博客摘录";
+    lines.push(`### ${label} · ${note.source || "未命名"} · ${note.title || "无标题"}`);
     lines.push("");
     lines.push(note.text);
     lines.push("");
@@ -102,6 +107,18 @@ export function renderDraft({ result, packet, day, packetName }) {
   for (const direction of DIRECTIONS) {
     const idle = handlesFor(result.included, direction).filter((handle) => !withPosts.has(handle));
     lines.push(`- ${DIRECTION_LABEL[direction]}：${idle.length === 0 ? "无" : idle.map((handle) => `@${handle}`).join("、")}`);
+  }
+  lines.push("");
+  lines.push("## 没能自动取到的播客或博客");
+  lines.push("");
+  if (mediaSkipped) {
+    lines.push("未拉取。");
+  } else if (mediaGaps.length === 0) {
+    lines.push("无。");
+  } else {
+    for (const gap of mediaGaps) {
+      lines.push(`- ${gap.name}：${gap.reason}`);
+    }
   }
   lines.push("");
   lines.push("## 模型素材");

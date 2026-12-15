@@ -31,6 +31,7 @@ test("update writes a draft and a packet without excluded text", async () => {
     postsPath,
     outDir: join(dir, "out"),
     now: new Date("2026-12-14T16:00:00.000Z"),
+    skipMedia: true,
   });
   const draft = await readFile(summary.draftPath, "utf8");
   const packet = JSON.parse(await readFile(summary.packetPath, "utf8"));
@@ -50,7 +51,7 @@ test("an empty following export does not wipe the roster", async () => {
   const followingPath = join(dir, "empty.txt");
   await writeFile(followingPath, "# nothing\n");
   await assert.rejects(
-    () => updateOnce({ followingPath, outDir: join(dir, "out"), now: new Date() }),
+    () => updateOnce({ followingPath, outDir: join(dir, "out"), now: new Date(), skipMedia: true }),
     /空的/,
   );
 });

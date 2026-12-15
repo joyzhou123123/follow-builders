@@ -17,5 +17,5 @@
   "newPacketClippedPosts": 4,
   "newSkillChars": 975,
   "editorialChars": 2579,
-  "note": "The 13 dropped posts are the old feed's accounts that are not in the direction roster. 14-day history was never in this payload, so removing that step saves more than these numbers show. A full day is also capped at 5 posts per account and 80 posts."
+  "note": "The 13 dropped posts are the old feed's accounts that are not in the direction roster. 14-day history was never in this payload, so removing that step saves more than these numbers show. A full day is also capped at 5 posts per account and 80 posts. Podcast and blog excerpts were measured separately on 2026-12-15: 16 items, 6313 characters, each at most 600."
 }
