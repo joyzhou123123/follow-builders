@@ -1,0 +1,15 @@
+{
+  "exportedAt": "2026-12-15T10:51:00+08:00",
+  "followCount": 137,
+  "included": 70,
+  "directions": {
+    "engineering": 23,
+    "ai-product": 23,
+    "design": 14,
+    "hardware": 10
+  },
+  "engineeringSupplementFollowed": 13,
+  "reviewedOutListed": 33,
+  "unlistedExclusions": 34,
+  "note": "The 13 engineering accounts poteto, mitchellh, simonw, mitsuhiko, thorstenball, badlogicgames, dexhorthy, thdxr, zachlloydtweets, theo, addyosmani, shadcn, and yetone were all followed. Handles outside the roster and the reviewed-out file are not stored. They are politicians, celebrities, brands, and personal accounts."
+}

@@ -1,0 +1,433 @@
+{
+  "version": 1,
+  "asOf": "2026-12-15",
+  "rule": "只有同时满足两条才进入简报：用户当前关注了这个账号，并且它在这份名单上。名单是四个方向，加上按简介复核后明确符合方向的账号。仅仅被关注、或仅仅出现在旧的集中名单里，都不够。政治家、名人、品牌和私人个人账号不写入本仓库。",
+  "directions": {
+    "engineering": "工程与编程 Agent",
+    "ai-product": "AI 产品",
+    "design": "UX 与产品设计",
+    "hardware": "用软件定义硬件"
+  },
+  "accounts": [
+    {
+      "handle": "yetone",
+      "name": "yetone",
+      "direction": "engineering",
+      "reason": "已确认的工程向。做 avante.nvim 等编码 Agent 环境。"
+    },
+    {
+      "handle": "shadcn",
+      "name": "shadcn",
+      "direction": "engineering",
+      "reason": "已确认的工程向。组件库，以及给 Agent 用的 skill。简介看不出方向，依据是这份已确认名单。"
+    },
+    {
+      "handle": "addyosmani",
+      "name": "Addy Osmani",
+      "direction": "engineering",
+      "reason": "已确认的工程向。Claude Code。"
+    },
+    {
+      "handle": "zachlloydtweets",
+      "name": "Zach Lloyd",
+      "direction": "engineering",
+      "reason": "已确认的工程向。Warp。"
+    },
+    {
+      "handle": "thdxr",
+      "name": "dax",
+      "direction": "engineering",
+      "reason": "已确认的工程向。OpenCode。"
+    },
+    {
+      "handle": "dexhorthy",
+      "name": "dex",
+      "direction": "engineering",
+      "reason": "已确认的工程向。Factory，以及 Agent 工程方法。"
+    },
+    {
+      "handle": "badlogicgames",
+      "name": "Mario Zechner",
+      "direction": "engineering",
+      "reason": "已确认的工程向。编码 Agent pi。"
+    },
+    {
+      "handle": "thorstenball",
+      "name": "Thorsten Ball",
+      "direction": "engineering",
+      "reason": "已确认的工程向。Amp。"
+    },
+    {
+      "handle": "mitsuhiko",
+      "name": "Armin Ronacher",
+      "direction": "engineering",
+      "reason": "已确认的工程向。Flask 作者，在做编码 Agent pi。"
+    },
+    {
+      "handle": "simonw",
+      "name": "Simon Willison",
+      "direction": "engineering",
+      "reason": "已确认的工程向。Datasette 与 LLM 工具链。"
+    },
+    {
+      "handle": "mitchellh",
+      "name": "Mitchell Hashimoto",
+      "direction": "engineering",
+      "reason": "已确认的工程向。Ghostty 与开发工具。"
+    },
+    {
+      "handle": "poteto",
+      "name": "lauren",
+      "direction": "engineering",
+      "reason": "已确认的工程向。用户同意纳入。编程 Agent 与工程方法。"
+    },
+    {
+      "handle": "theo",
+      "name": "Theo",
+      "direction": "engineering",
+      "reason": "已确认的工程向。T3 Code。写作时跳过与产品无关的玩梗。"
+    },
+    {
+      "handle": "bcherny",
+      "name": "Boris Cherny",
+      "direction": "engineering",
+      "reason": "简介是 Claude（Anthropic）。编程 Agent 产品线上的一手工程。"
+    },
+    {
+      "handle": "thsottiaux",
+      "name": "Tibo",
+      "direction": "engineering",
+      "reason": "简介是 Codex 与 ChatGPT（OpenAI）。"
+    },
+    {
+      "handle": "thenanyu",
+      "name": "Nan Yu",
+      "direction": "engineering",
+      "reason": "简介是 Codex（OpenAI），此前 Linear。"
+    },
+    {
+      "handle": "trq212",
+      "name": "Thariq",
+      "direction": "engineering",
+      "reason": "OpenAI，此前 Claude Code。"
+    },
+    {
+      "handle": "steipete",
+      "name": "Peter Steinberger",
+      "direction": "engineering",
+      "reason": "在做 OpenClaw。"
+    },
+    {
+      "handle": "swyx",
+      "name": "swyx",
+      "direction": "engineering",
+      "reason": "smol.ai、Cognition、Latent Space。工程和开发者工具，不是转述账号。"
+    },
+    {
+      "handle": "amasad",
+      "name": "Amjad Masad",
+      "direction": "engineering",
+      "reason": "Replit。编码与 Agent 产品。"
+    },
+    {
+      "handle": "rauchg",
+      "name": "Guillermo Rauch",
+      "direction": "engineering",
+      "reason": "Vercel。开发者工具与部署。"
+    },
+    {
+      "handle": "karpathy",
+      "name": "Andrej Karpathy",
+      "direction": "engineering",
+      "reason": "模型与 Agent 的工程实践。简介为空，不按空简介排除，方向角色已经确认。"
+    },
+    {
+      "handle": "AgentShareAI",
+      "name": "AgentShare",
+      "direction": "engineering",
+      "reason": "产品账号。简介写明是面向各种模型的 agent workspace。只记产品事实，跳过广告句。"
+    },
+    {
+      "handle": "clairevo",
+      "name": "claire vo",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。ChatPRD，AI 产品工作流。"
+    },
+    {
+      "handle": "destraynor",
+      "name": "Des Traynor",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。Intercom / Fin。"
+    },
+    {
+      "handle": "emollick",
+      "name": "Ethan Mollick",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。用真实任务检验模型边界。"
+    },
+    {
+      "handle": "lennysan",
+      "name": "Lenny Rachitsky",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。产品团队如何使用 AI。"
+    },
+    {
+      "handle": "hnshah",
+      "name": "Hiten Shah",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。记录怎样和编码 Agent 一起做产品。"
+    },
+    {
+      "handle": "kevinweil",
+      "name": "Kevin Weil",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。模型产品负责人。"
+    },
+    {
+      "handle": "OfficialLoganK",
+      "name": "Logan Kilpatrick",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。Gemini 与 AI Studio。"
+    },
+    {
+      "handle": "joulee",
+      "name": "Julie Zhuo",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。产品判断与管理。"
+    },
+    {
+      "handle": "sarahmsachs",
+      "name": "Sarah Sachs",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。Notion AI 负责人。"
+    },
+    {
+      "handle": "saranormous",
+      "name": "sarah guo",
+      "direction": "ai-product",
+      "reason": "已确认的 AI 产品方向。她也是投资人，不因此改判。"
+    },
+    {
+      "handle": "_catwu",
+      "name": "cat",
+      "direction": "ai-product",
+      "reason": "OpenAI 核心产品，此前 Claude Code。"
+    },
+    {
+      "handle": "levie",
+      "name": "Aaron Levie",
+      "direction": "ai-product",
+      "reason": "Box。企业内容里的 AI 产品。"
+    },
+    {
+      "handle": "joshwoodward",
+      "name": "Josh Woodward",
+      "direction": "ai-product",
+      "reason": "Google Labs、Gemini、AI Studio 的产品负责人。"
+    },
+    {
+      "handle": "realmadhuguru",
+      "name": "Madhu Guru",
+      "direction": "ai-product",
+      "reason": "Meta 的 AI 产品负责人，此前带 Gemini 等产品。"
+    },
+    {
+      "handle": "danshipper",
+      "name": "Dan Shipper",
+      "direction": "ai-product",
+      "reason": "Every 的 AI 产品与用法。纯推广句在写作时跳过。"
+    },
+    {
+      "handle": "sama",
+      "name": "Sam Altman",
+      "direction": "ai-product",
+      "reason": "OpenAI 的产品与公司方向。"
+    },
+    {
+      "handle": "claudeai",
+      "name": "Claude",
+      "direction": "ai-product",
+      "reason": "官方产品账号。只记已经发布的产品事实。"
+    },
+    {
+      "handle": "AnthropicAI",
+      "name": "Anthropic",
+      "direction": "ai-product",
+      "reason": "用户已关注的 AI 产品公司账号。只记已经发布的产品事实，不把研究预告写成上线。"
+    },
+    {
+      "handle": "OpenAI",
+      "name": "OpenAI",
+      "direction": "ai-product",
+      "reason": "用户已关注的 AI 产品公司账号。只记已经发布的产品事实，不把预告写成上线。"
+    },
+    {
+      "handle": "GoogleLabs",
+      "name": "Google Labs",
+      "direction": "ai-product",
+      "reason": "官方 AI 产品实验账号。只记已经能使用的变化。"
+    },
+    {
+      "handle": "simonlast",
+      "name": "Simon Last",
+      "direction": "ai-product",
+      "reason": "简介是在做 Notion。纳入产品方向。工程补充组因长期缺少原创帖没有把他算进工程组；帖少就在写作时跳过，不做 14 日封禁。"
+    },
+    {
+      "handle": "raizamrtn",
+      "name": "Raiza Martin",
+      "direction": "ai-product",
+      "reason": "曾共同创立 NotebookLM、Google Labs，现于 Apple 做产品。简介对得上 AI 产品。"
+    },
+    {
+      "handle": "stevenbjohnson",
+      "name": "Steven Johnson",
+      "direction": "ai-product",
+      "reason": "Gemini Notebook 与 Google Labs 的产品编辑负责人。"
+    },
+    {
+      "handle": "ammaar",
+      "name": "Ammaar Reshi",
+      "direction": "design",
+      "reason": "已确认的设计方向。Google AI Studio 的产品与设计。"
+    },
+    {
+      "handle": "Wattenberger",
+      "name": "Amelia Wattenberger",
+      "direction": "design",
+      "reason": "已确认的设计方向。聊天框之外的 AI 界面。"
+    },
+    {
+      "handle": "ryolu_",
+      "name": "Ryo Lu",
+      "direction": "design",
+      "reason": "已确认的设计方向。Cursor 设计。"
+    },
+    {
+      "handle": "jennywen",
+      "name": "jenny wen",
+      "direction": "design",
+      "reason": "已确认的设计方向。Cursor / Bot 设计负责人。"
+    },
+    {
+      "handle": "nlevin",
+      "name": "Noah Levin",
+      "direction": "design",
+      "reason": "已确认的设计方向。Figma 设计副总裁。"
+    },
+    {
+      "handle": "pablostanley",
+      "name": "Pablo Stanley",
+      "direction": "design",
+      "reason": "已确认的设计方向。Anthropic 设计。"
+    },
+    {
+      "handle": "karinanguyen",
+      "name": "Karina",
+      "direction": "design",
+      "reason": "已确认的设计方向。在做 Thoughtful，此前在 OpenAI 与 Anthropic 做产品。"
+    },
+    {
+      "handle": "op7418",
+      "name": "歸藏",
+      "direction": "design",
+      "reason": "已确认的设计方向。设计、开源工具与实测。周刊盘点不是一手建造。"
+    },
+    {
+      "handle": "soleio",
+      "name": "Soleio",
+      "direction": "design",
+      "reason": "已确认的设计方向。设计师与产品发明。"
+    },
+    {
+      "handle": "LukeW",
+      "name": "Luke Wroblewski",
+      "direction": "design",
+      "reason": "已确认的设计方向。产品设计与多端工作流。"
+    },
+    {
+      "handle": "skuwamoto",
+      "name": "Sho Kuwamoto",
+      "direction": "design",
+      "reason": "前 Figma 产品副总裁。简介对得上产品设计，不在十人名单里，但方向符合。"
+    },
+    {
+      "handle": "jmdenisme",
+      "name": "Jean-Marc Denis",
+      "direction": "design",
+      "reason": "Meta AI 设计总监。简介对得上 UX 与产品设计。"
+    },
+    {
+      "handle": "iansilber",
+      "name": "Ian Silber",
+      "direction": "design",
+      "reason": "前 OpenAI 设计负责人。简介对得上产品设计。"
+    },
+    {
+      "handle": "jeffpatton",
+      "name": "Jeff Patton",
+      "direction": "design",
+      "reason": "写产品、教别人做产品。简介没有写 AI；方向里的产品设计覆盖这项工作。"
+    },
+    {
+      "handle": "tfadell",
+      "name": "Tony Fadell",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。设备形态与软件体验。"
+    },
+    {
+      "handle": "aparnacd",
+      "name": "Aparna Chennapragada",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。MuseWear，可穿戴与视觉产品。"
+    },
+    {
+      "handle": "getpeid",
+      "name": "Carl Pei",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。Nothing。"
+    },
+    {
+      "handle": "jesselyu",
+      "name": "Jesse Lyu",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。rabbit。"
+    },
+    {
+      "handle": "adcock_brett",
+      "name": "Brett Adcock",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。Figure 等人形机器人，以及用软件定义的设备。"
+    },
+    {
+      "handle": "BerntBornich",
+      "name": "Bernt Bornich",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。1X。"
+    },
+    {
+      "handle": "xiaopenghexpeng",
+      "name": "Xiaopeng He",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。小鹏，软件定义汽车。"
+    },
+    {
+      "handle": "kalinowski007",
+      "name": "Caitlin Kalinowski",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。简介只有 she tinkers。纳入是因为该方向已确认她做 AR 硬件，不是因为这句简介。"
+    },
+    {
+      "handle": "jasonyuan",
+      "name": "Jason Yuan",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。前 Apple 设计，做 AI 个人计算交互。"
+    },
+    {
+      "handle": "dsiroker",
+      "name": "Dan Siroker",
+      "direction": "hardware",
+      "reason": "已确认的硬件方向。Limitless 可穿戴。投资动态不单独当新闻。"
+    }
+  ]
+}

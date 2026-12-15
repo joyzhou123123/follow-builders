@@ -1,0 +1,19 @@
+{
+  "name": "follow-builders",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Draft a bilingual builder digest from your own follows and four directions. Does not send email.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "follow-builders": "./bin/follow-builders.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node bin/follow-builders.js check",
+    "update": "node bin/follow-builders.js update"
+  }
+}
