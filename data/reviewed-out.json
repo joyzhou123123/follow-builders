@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "asOf": "2026-12-15",
+  "rule": "这些账号在 2026-12-15 的关注导出里，经简介和方向复核后不进入简报。政治家、名人、品牌和私人个人账号只按类别排除，不在这里列句柄。",
+  "accounts": [
+    {
+      "handle": "FinanceYF5",
+      "name": "AI Will",
+      "reason": "行业分析与增长顾问，以转述为主，不是四个方向里的建造者。"
+    },
+    {
+      "handle": "dotey",
+      "name": "宝玉",
+      "reason": "简介是学习和传播 AI。已有结论：翻译和盘点，不作追踪作者。"
+    },
+    {
+      "handle": "vista8",
+      "name": "向阳乔木",
+      "reason": "简介是个人爱好和 PM 自称，看不出 AI 产品建造。"
+    },
+    {
+      "handle": "adityaag",
+      "name": "Aditya Agarwal",
+      "reason": "投资人，以及健康公司创始人。简介不在四个方向。"
+    },
+    {
+      "handle": "nikunj",
+      "name": "Nikunj Kothari",
+      "reason": "投资人。投资了公司不等于本人在做这四个方向。"
+    },
+    {
+      "handle": "garrytan",
+      "name": "Garry Tan",
+      "reason": "YC 与创始人社区。不是这四个方向的主业。"
+    },
+    {
+      "handle": "petergyang",
+      "name": "Peter Yang",
+      "reason": "实用教程和指南，属于引流，不是建造记录。"
+    },
+    {
+      "handle": "AmandaAskell",
+      "name": "Amanda Askell",
+      "reason": "AI 伦理研究。不在四个方向里。"
+    },
+    {
+      "handle": "alexalbert__",
+      "name": "Alex Albert",
+      "reason": "Anthropic 研究岗位。不在四个方向里。"
+    },
+    {
+      "handle": "mattturck",
+      "name": "Matt Turck",
+      "reason": "投资人与播客主持人。"
+    },
+    {
+      "handle": "zarazhangrui",
+      "name": "Zara Zhang",
+      "reason": "不再使用她的集中名单。这个账号本身是视频和摘要，不是四个方向。"
+    },
+    {
+      "handle": "Khazix0918",
+      "name": "数字生命卡兹克",
+      "reason": "简介是公众号栏目，没有产品、设计、硬件或工程建造角色。"
+    },
+    {
+      "handle": "AiWithSania",
+      "name": "Sania",
+      "reason": "付费合作与工具盘点。"
+    },
+    {
+      "handle": "JustinLin610",
+      "name": "Junyang Lin",
+      "reason": "简介只写在做 p7k，看不出四个方向中的哪一个。"
+    },
+    {
+      "handle": "huybery",
+      "name": "Binyuan Hui",
+      "reason": "简介只有前阿里 Qwen，没有当前的方向角色。"
+    },
+    {
+      "handle": "HamelHusain",
+      "name": "Hamel Husain",
+      "reason": "Evals 方法与教学。工程补充说明明确不把他当作编程 Agent 建造者。"
+    },
+    {
+      "handle": "PJaccetturo",
+      "name": "PJ Ace",
+      "reason": "以播放量为主的创作者。"
+    },
+    {
+      "handle": "gabriel1",
+      "name": "gabriel",
+      "reason": "研究背景，加上简介未说明方向的公司。"
+    },
+    {
+      "handle": "venturetwins",
+      "name": "Justine Moore",
+      "reason": "投资人。"
+    },
+    {
+      "handle": "lulumeservey",
+      "name": "Lulu Cheng Meservey",
+      "reason": "传播与董事会，不是四个方向。"
+    },
+    {
+      "handle": "rileybrown",
+      "name": "Riley Brown",
+      "reason": "YouTube 与 newsletter。"
+    },
+    {
+      "handle": "george__mack",
+      "name": "George Mack",
+      "reason": "随笔，不是建造记录。"
+    },
+    {
+      "handle": "mckaywrigley",
+      "name": "Mckay Wrigley",
+      "reason": "教学和感想。工程补充说明明确不纳入。"
+    },
+    {
+      "handle": "ilyasut",
+      "name": "Ilya Sutskever",
+      "reason": "研究机构。不在四个方向里。"
+    },
+    {
+      "handle": "lilianweng",
+      "name": "Lilian Weng",
+      "reason": "研究与博客。不在四个方向里。"
+    },
+    {
+      "handle": "ylecun",
+      "name": "Yann LeCun",
+      "reason": "研究。不在四个方向里。"
+    },
+    {
+      "handle": "geoffreyhinton",
+      "name": "Geoffrey Hinton",
+      "reason": "研究。不在四个方向里。"
+    },
+    {
+      "handle": "lexfridman",
+      "name": "Lex Fridman",
+      "reason": "播客主持人。"
+    },
+    {
+      "handle": "gregisenberg",
+      "name": "GREG ISENBERG",
+      "reason": "每日创业点子和节目。"
+    },
+    {
+      "handle": "scottyujan",
+      "name": "Scott Yu-Jan",
+      "reason": "艺术家与设计师。简介没有产品设计或 AI 界面工作。"
+    },
+    {
+      "handle": "tracyyun66",
+      "name": "tracy.ai",
+      "reason": "个人副业记录，不是方向来源。"
+    },
+    {
+      "handle": "roelofbotha",
+      "name": "Roelof Botha",
+      "reason": "投资人。"
+    },
+    {
+      "handle": "reidhoffman",
+      "name": "Reid Hoffman",
+      "reason": "投资人。简介里的生物医学模型项目不是这四个方向。"
+    }
+  ]
+}

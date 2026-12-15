@@ -1,4 +1,8 @@
-scripts/node_modules/
+node_modules/
+drafts/
 .env
 *.log
 .DS_Store
+following.txt
+posts.local.json
+notes.local.json
